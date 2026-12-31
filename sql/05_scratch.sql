@@ -1,0 +1,1 @@
+SELECT DISTINCT market FROM dim_market WHERE state = 'Tamil Nadu' LIMIT 30;
